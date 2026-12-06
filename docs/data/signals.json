@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:09:19.158821+00:00",
+  "generated_at": "2026-12-06T01:32:36.012246+00:00",
   "timeframe": "4h",
   "strategy": "double_bottom_gate_v2 (2026-07 refactor: tek gate + confidence hiyerarsisi)",
   "parameters": {
@@ -15,11 +15,11 @@
     "rsi_oversold_threshold": 35
   },
   "summary": {
-    "total_scanned": 124,
-    "skipped_no_data": 25,
-    "skipped_gate_rejected": 99,
+    "total_scanned": 92,
+    "skipped_no_data": 18,
+    "skipped_gate_rejected": 74,
     "matched": 0,
-    "watchlist": 1
+    "watchlist": 2
   },
   "signals": [],
   "watchlist": [
@@ -27,25 +27,49 @@
       "symbol": "NEAR/USDT",
       "trend": "referans_degisti",
       "momentum_pct": null,
-      "combined_dist_pct": 7.095,
-      "current_rsi": 39.05,
+      "combined_dist_pct": 4.922,
+      "current_rsi": 42.75,
       "rsi_oversold": false,
       "swing_1_leg_id": 28,
       "swing_1_duration_bars": 179,
       "swing_1_fib_ratio": 0.786,
       "swing_1_fib_price": 2.931758,
-      "swing_1_dist_pct": 6.814,
+      "swing_1_dist_pct": 3.676,
       "swing_1_a_time": "2026-09-13T08:00:00+00:00",
       "swing_1_b_time": "2026-10-13T04:00:00+00:00",
       "swing_2_leg_id": 36,
-      "swing_2_duration_bars": 35,
-      "swing_2_fib_ratio": 1.272,
-      "swing_2_fib_price": 2.72432,
-      "swing_2_dist_pct": 0.282,
+      "swing_2_duration_bars": 36,
+      "swing_2_fib_ratio": 1.618,
+      "swing_2_fib_price": 2.85964,
+      "swing_2_dist_pct": 1.246,
       "swing_2_a_time": "2026-11-29T20:00:00+00:00",
-      "swing_2_b_time": "2026-12-05T16:00:00+00:00",
-      "reference_id": "2026-09-13T08:00:00+00:00|2026-10-13T04:00:00+00:00|2026-11-29T20:00:00+00:00|2026-12-05T16:00:00+00:00",
-      "volume_24h_usdt": 56545024.55
+      "swing_2_b_time": "2026-12-05T20:00:00+00:00",
+      "reference_id": "2026-09-13T08:00:00+00:00|2026-10-13T04:00:00+00:00|2026-11-29T20:00:00+00:00|2026-12-05T20:00:00+00:00",
+      "volume_24h_usdt": 38991228.19
+    },
+    {
+      "symbol": "PUMP/USDT",
+      "trend": "yeni",
+      "momentum_pct": null,
+      "combined_dist_pct": 9.941,
+      "current_rsi": 35.35,
+      "rsi_oversold": false,
+      "swing_1_leg_id": 15,
+      "swing_1_duration_bars": 221,
+      "swing_1_fib_ratio": 0.786,
+      "swing_1_fib_price": 0.002366,
+      "swing_1_dist_pct": 6.079,
+      "swing_1_a_time": "2026-07-29T20:00:00+00:00",
+      "swing_1_b_time": "2026-09-04T16:00:00+00:00",
+      "swing_2_leg_id": 27,
+      "swing_2_duration_bars": 8,
+      "swing_2_fib_ratio": 1.618,
+      "swing_2_fib_price": 0.002311,
+      "swing_2_dist_pct": 3.862,
+      "swing_2_a_time": "2026-11-29T20:00:00+00:00",
+      "swing_2_b_time": "2026-12-01T04:00:00+00:00",
+      "reference_id": "2026-07-29T20:00:00+00:00|2026-09-04T16:00:00+00:00|2026-11-29T20:00:00+00:00|2026-12-01T04:00:00+00:00",
+      "volume_24h_usdt": 7716442.86
     }
   ]
 }
