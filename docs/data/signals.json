@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:07:45.458143+00:00",
+  "generated_at": "2026-12-16T22:56:44.150166+00:00",
   "timeframe": "4h",
   "strategy": "double_bottom_gate_v2 (2026-07 refactor: tek gate + confidence hiyerarsisi)",
   "parameters": {
@@ -15,9 +15,9 @@
     "rsi_oversold_threshold": 35
   },
   "summary": {
-    "total_scanned": 80,
-    "skipped_no_data": 24,
-    "skipped_gate_rejected": 56,
+    "total_scanned": 82,
+    "skipped_no_data": 23,
+    "skipped_gate_rejected": 59,
     "matched": 0,
     "watchlist": 0
   },
