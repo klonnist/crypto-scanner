@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:56:44.150166+00:00",
+  "generated_at": "2026-12-17T03:03:31.763984+00:00",
   "timeframe": "4h",
   "strategy": "double_bottom_gate_v2 (2026-07 refactor: tek gate + confidence hiyerarsisi)",
   "parameters": {
@@ -19,8 +19,33 @@
     "skipped_no_data": 23,
     "skipped_gate_rejected": 59,
     "matched": 0,
-    "watchlist": 0
+    "watchlist": 1
   },
   "signals": [],
-  "watchlist": []
+  "watchlist": [
+    {
+      "symbol": "NIGHT/USDT",
+      "trend": "yeni",
+      "momentum_pct": null,
+      "combined_dist_pct": 14.817,
+      "current_rsi": 35.61,
+      "rsi_oversold": false,
+      "swing_1_leg_id": 25,
+      "swing_1_duration_bars": 78,
+      "swing_1_fib_ratio": 0.618,
+      "swing_1_fib_price": 0.033388,
+      "swing_1_dist_pct": 0.883,
+      "swing_1_a_time": "2026-09-23T20:00:00+00:00",
+      "swing_1_b_time": "2026-10-06T20:00:00+00:00",
+      "swing_2_leg_id": 37,
+      "swing_2_duration_bars": 8,
+      "swing_2_fib_ratio": 1.618,
+      "swing_2_fib_price": 0.039136,
+      "swing_2_dist_pct": 13.934,
+      "swing_2_a_time": "2026-12-06T00:00:00+00:00",
+      "swing_2_b_time": "2026-12-07T08:00:00+00:00",
+      "reference_id": "2026-09-23T20:00:00+00:00|2026-10-06T20:00:00+00:00|2026-12-06T00:00:00+00:00|2026-12-07T08:00:00+00:00",
+      "volume_24h_usdt": 1366480.57
+    }
+  ]
 }
