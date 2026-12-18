@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:48:01.966410+00:00",
+  "generated_at": "2026-12-18T14:43:49.323756+00:00",
   "timeframe": "4h",
   "strategy": "double_bottom_gate_v2 (2026-07 refactor: tek gate + confidence hiyerarsisi)",
   "parameters": {
@@ -15,37 +15,12 @@
     "rsi_oversold_threshold": 35
   },
   "summary": {
-    "total_scanned": 84,
-    "skipped_no_data": 23,
-    "skipped_gate_rejected": 61,
+    "total_scanned": 82,
+    "skipped_no_data": 22,
+    "skipped_gate_rejected": 60,
     "matched": 0,
-    "watchlist": 1
+    "watchlist": 0
   },
   "signals": [],
-  "watchlist": [
-    {
-      "symbol": "STX/USDT",
-      "trend": "yeni",
-      "momentum_pct": null,
-      "combined_dist_pct": 4.606,
-      "current_rsi": 55.58,
-      "rsi_oversold": false,
-      "swing_1_leg_id": 21,
-      "swing_1_duration_bars": 101,
-      "swing_1_fib_ratio": 0.618,
-      "swing_1_fib_price": 0.180233,
-      "swing_1_dist_pct": 3.81,
-      "swing_1_a_time": "2026-08-18T00:00:00+00:00",
-      "swing_1_b_time": "2026-09-03T20:00:00+00:00",
-      "swing_2_leg_id": 41,
-      "swing_2_duration_bars": 12,
-      "swing_2_fib_ratio": 1.618,
-      "swing_2_fib_price": 0.185622,
-      "swing_2_dist_pct": 0.796,
-      "swing_2_a_time": "2026-12-11T04:00:00+00:00",
-      "swing_2_b_time": "2026-12-13T04:00:00+00:00",
-      "reference_id": "2026-08-18T00:00:00+00:00|2026-09-03T20:00:00+00:00|2026-12-11T04:00:00+00:00|2026-12-13T04:00:00+00:00",
-      "volume_24h_usdt": 1039680.9
-    }
-  ]
+  "watchlist": []
 }
