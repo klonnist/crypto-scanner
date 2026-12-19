@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:32:51.036359+00:00",
+  "generated_at": "2026-12-19T22:48:50.444778+00:00",
   "timeframe": "4h",
   "strategy": "double_bottom_gate_v2 (2026-07 refactor: tek gate + confidence hiyerarsisi)",
   "parameters": {
@@ -15,61 +15,37 @@
     "rsi_oversold_threshold": 35
   },
   "summary": {
-    "total_scanned": 69,
-    "skipped_no_data": 14,
-    "skipped_gate_rejected": 55,
+    "total_scanned": 65,
+    "skipped_no_data": 11,
+    "skipped_gate_rejected": 54,
     "matched": 0,
-    "watchlist": 2
+    "watchlist": 1
   },
   "signals": [],
   "watchlist": [
     {
-      "symbol": "AAVE/USDT",
-      "trend": "yeni",
-      "momentum_pct": null,
-      "combined_dist_pct": 3.795,
-      "current_rsi": 62.38,
-      "rsi_oversold": false,
-      "swing_1_leg_id": 23,
-      "swing_1_duration_bars": 64,
-      "swing_1_fib_ratio": 0.786,
-      "swing_1_fib_price": 95.2857,
-      "swing_1_dist_pct": 0.382,
-      "swing_1_a_time": "2026-08-14T12:00:00+00:00",
-      "swing_1_b_time": "2026-08-25T04:00:00+00:00",
-      "swing_2_leg_id": 46,
-      "swing_2_duration_bars": 37,
-      "swing_2_fib_ratio": 1.272,
-      "swing_2_fib_price": 99.02912,
-      "swing_2_dist_pct": 3.412,
-      "swing_2_a_time": "2026-12-10T12:00:00+00:00",
-      "swing_2_b_time": "2026-12-16T16:00:00+00:00",
-      "reference_id": "2026-08-14T12:00:00+00:00|2026-08-25T04:00:00+00:00|2026-12-10T12:00:00+00:00|2026-12-16T16:00:00+00:00",
-      "volume_24h_usdt": 1553937.02
-    },
-    {
       "symbol": "PEPE/USDT",
-      "trend": "yeni",
-      "momentum_pct": null,
-      "combined_dist_pct": 10.364,
-      "current_rsi": 68.24,
+      "trend": "sabit",
+      "momentum_pct": 0.019,
+      "combined_dist_pct": 10.345,
+      "current_rsi": 67.98,
       "rsi_oversold": false,
       "swing_1_leg_id": 43,
       "swing_1_duration_bars": 174,
       "swing_1_fib_ratio": 0.618,
       "swing_1_fib_price": 4e-06,
-      "swing_1_dist_pct": 5.382,
+      "swing_1_dist_pct": 5.557,
       "swing_1_a_time": "2026-10-31T08:00:00+00:00",
       "swing_1_b_time": "2026-11-29T08:00:00+00:00",
       "swing_2_leg_id": 47,
       "swing_2_duration_bars": 24,
       "swing_2_fib_ratio": 1.618,
       "swing_2_fib_price": 4e-06,
-      "swing_2_dist_pct": 4.982,
+      "swing_2_dist_pct": 4.788,
       "swing_2_a_time": "2026-12-08T16:00:00+00:00",
       "swing_2_b_time": "2026-12-12T16:00:00+00:00",
       "reference_id": "2026-10-31T08:00:00+00:00|2026-11-29T08:00:00+00:00|2026-12-08T16:00:00+00:00|2026-12-12T16:00:00+00:00",
-      "volume_24h_usdt": 16543597.32
+      "volume_24h_usdt": 17426439.92
     }
   ]
 }
