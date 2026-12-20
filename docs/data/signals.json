@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:39:18.857346+00:00",
+  "generated_at": "2026-12-20T14:06:41.060999+00:00",
   "timeframe": "4h",
   "strategy": "double_bottom_gate_v2 (2026-07 refactor: tek gate + confidence hiyerarsisi)",
   "parameters": {
@@ -15,9 +15,9 @@
     "rsi_oversold_threshold": 35
   },
   "summary": {
-    "total_scanned": 56,
-    "skipped_no_data": 10,
-    "skipped_gate_rejected": 46,
+    "total_scanned": 55,
+    "skipped_no_data": 8,
+    "skipped_gate_rejected": 47,
     "matched": 0,
     "watchlist": 1
   },
@@ -26,26 +26,26 @@
     {
       "symbol": "PEPE/USDT",
       "trend": "iyilesiyor",
-      "momentum_pct": 0.052,
-      "combined_dist_pct": 10.251,
-      "current_rsi": 63.82,
+      "momentum_pct": 0.121,
+      "combined_dist_pct": 10.13,
+      "current_rsi": 59.61,
       "rsi_oversold": false,
       "swing_1_leg_id": 43,
       "swing_1_duration_bars": 174,
       "swing_1_fib_ratio": 0.618,
       "swing_1_fib_price": 4e-06,
-      "swing_1_dist_pct": 6.417,
+      "swing_1_dist_pct": 7.524,
       "swing_1_a_time": "2026-10-31T08:00:00+00:00",
       "swing_1_b_time": "2026-11-29T08:00:00+00:00",
       "swing_2_leg_id": 47,
       "swing_2_duration_bars": 24,
       "swing_2_fib_ratio": 1.618,
       "swing_2_fib_price": 4e-06,
-      "swing_2_dist_pct": 3.834,
+      "swing_2_dist_pct": 2.605,
       "swing_2_a_time": "2026-12-08T16:00:00+00:00",
       "swing_2_b_time": "2026-12-12T16:00:00+00:00",
       "reference_id": "2026-10-31T08:00:00+00:00|2026-11-29T08:00:00+00:00|2026-12-08T16:00:00+00:00|2026-12-12T16:00:00+00:00",
-      "volume_24h_usdt": 12680601.08
+      "volume_24h_usdt": 10301579.42
     }
   ]
 }
