@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:58:23.744522+00:00",
+  "generated_at": "2026-12-24T12:12:57.118825+00:00",
   "timeframe": "4h",
   "strategy": "double_bottom_gate_v2 (2026-07 refactor: tek gate + confidence hiyerarsisi)",
   "parameters": {
@@ -15,37 +15,12 @@
     "rsi_oversold_threshold": 35
   },
   "summary": {
-    "total_scanned": 61,
-    "skipped_no_data": 16,
-    "skipped_gate_rejected": 45,
+    "total_scanned": 63,
+    "skipped_no_data": 17,
+    "skipped_gate_rejected": 46,
     "matched": 0,
-    "watchlist": 1
+    "watchlist": 0
   },
   "signals": [],
-  "watchlist": [
-    {
-      "symbol": "AAVE/USDT",
-      "trend": "kotulesiyor",
-      "momentum_pct": -1.151,
-      "combined_dist_pct": 14.677,
-      "current_rsi": 49.12,
-      "rsi_oversold": false,
-      "swing_1_leg_id": 23,
-      "swing_1_duration_bars": 64,
-      "swing_1_fib_ratio": 0.786,
-      "swing_1_fib_price": 95.2857,
-      "swing_1_dist_pct": 3.69,
-      "swing_1_a_time": "2026-08-14T12:00:00+00:00",
-      "swing_1_b_time": "2026-08-25T04:00:00+00:00",
-      "swing_2_leg_id": 48,
-      "swing_2_duration_bars": 27,
-      "swing_2_fib_ratio": 1.272,
-      "swing_2_fib_price": 103.09808,
-      "swing_2_dist_pct": 10.988,
-      "swing_2_a_time": "2026-12-19T00:00:00+00:00",
-      "swing_2_b_time": "2026-12-23T12:00:00+00:00",
-      "reference_id": "2026-08-14T12:00:00+00:00|2026-08-25T04:00:00+00:00|2026-12-19T00:00:00+00:00|2026-12-23T12:00:00+00:00",
-      "volume_24h_usdt": 1103709.4
-    }
-  ]
+  "watchlist": []
 }
