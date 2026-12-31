@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:12:20.734404+00:00",
+  "generated_at": "2026-12-31T10:15:11.388180+00:00",
   "timeframe": "4h",
   "strategy": "double_bottom_gate_v2 (2026-07 refactor: tek gate + confidence hiyerarsisi)",
   "parameters": {
@@ -24,28 +24,28 @@
   "signals": [],
   "watchlist": [
     {
-      "symbol": "MAGIC/USDT",
-      "trend": "sabit",
-      "momentum_pct": -0.037,
-      "combined_dist_pct": 7.256,
-      "current_rsi": 71.11,
+      "symbol": "AAVE/USDT",
+      "trend": "yeni",
+      "momentum_pct": null,
+      "combined_dist_pct": 13.958,
+      "current_rsi": 54.94,
       "rsi_oversold": false,
-      "swing_1_leg_id": 40,
-      "swing_1_duration_bars": 49,
-      "swing_1_fib_ratio": 0.618,
-      "swing_1_fib_price": 0.080635,
-      "swing_1_dist_pct": 4.879,
-      "swing_1_a_time": "2026-10-08T16:00:00+00:00",
-      "swing_1_b_time": "2026-10-16T20:00:00+00:00",
-      "swing_2_leg_id": 53,
-      "swing_2_duration_bars": 14,
+      "swing_1_leg_id": 23,
+      "swing_1_duration_bars": 64,
+      "swing_1_fib_ratio": 0.786,
+      "swing_1_fib_price": 95.2857,
+      "swing_1_dist_pct": 1.253,
+      "swing_1_a_time": "2026-08-14T12:00:00+00:00",
+      "swing_1_b_time": "2026-08-25T04:00:00+00:00",
+      "swing_2_leg_id": 49,
+      "swing_2_duration_bars": 12,
       "swing_2_fib_ratio": 1.272,
-      "swing_2_fib_price": 0.086629,
-      "swing_2_dist_pct": 2.376,
-      "swing_2_a_time": "2026-12-26T12:00:00+00:00",
-      "swing_2_b_time": "2026-12-28T20:00:00+00:00",
-      "reference_id": "2026-10-08T16:00:00+00:00|2026-10-16T20:00:00+00:00|2026-12-26T12:00:00+00:00|2026-12-28T20:00:00+00:00",
-      "volume_24h_usdt": 1320978.2
+      "swing_2_fib_price": 85.6044,
+      "swing_2_dist_pct": 12.704,
+      "swing_2_a_time": "2026-12-23T12:00:00+00:00",
+      "swing_2_b_time": "2026-12-25T12:00:00+00:00",
+      "reference_id": "2026-08-14T12:00:00+00:00|2026-08-25T04:00:00+00:00|2026-12-23T12:00:00+00:00|2026-12-25T12:00:00+00:00",
+      "volume_24h_usdt": 3010709.81
     }
   ]
 }
